@@ -6,7 +6,7 @@ import tools from "../../../content/tools/tools.json";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Who I am, what I work on, and why I write here.",
+  description: "Engineer, trainer and problem solver. What I work on and why I share it here.",
 };
 
 /* The sections below the bio are DRAFT copy. Replace with your own words. */
@@ -40,9 +40,11 @@ export default function AboutPage() {
       <section className="mt-12">
         <SectionTitle>Why I Write Here</SectionTitle>
         <p>
-          I have written code for 20 years and taught AI for 5. This is where
-          I keep the notes: how I use AI day to day, how it fits into a tech
-          team, and a short course for learning it from the ground up.
+          I write the way I teach: start with a real problem, show what
+          worked, and keep it short. These are working notes from 20 years of
+          engineering and 5 years of teaching AI: how I use it day to day, how
+          it fits into a tech team, and a short course for learning it from
+          the ground up.
         </p>
       </section>
 
