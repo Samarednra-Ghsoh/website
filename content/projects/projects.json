@@ -1,0 +1,19 @@
+{
+  "current": [
+    {
+      "name": "appse ai",
+      "description": "B2B AI and automation orchestration. What I work on every day."
+    }
+  ],
+  "previous": [
+    {
+      "name": "APPSeCONNECT",
+      "description": "The integration platform (iPaaS) I spent years building. Still my reference for ERP sync."
+    },
+    { "name": "SBOeConnect", "description": "" },
+    { "name": "NAVeConnect", "description": "" },
+    { "name": "B2BMage", "description": "" },
+    { "name": "B2BWoo", "description": "" }
+  ],
+  "experiments": []
+}

@@ -31,6 +31,17 @@ export default defineConfig({
         light: "github-dark",
         dark: "github-dark",
       },
+      // No Fumadocs language icons; the label is plain text.
+      icon: false,
+      // Expose the language so the custom <pre> can print its label.
+      transformers: [
+        {
+          name: "data-language",
+          pre(node) {
+            node.properties["data-language"] = this.options.lang;
+          },
+        },
+      ],
     },
   },
 });
