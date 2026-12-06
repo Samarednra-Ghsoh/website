@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { PageTitle, SectionTitle, TextLink } from "@/components/primitives";
 import { Bio, greeting } from "@/lib/profile";
 import { site } from "@/lib/site";
-import projects from "../../../content/projects/projects.json";
 import tools from "../../../content/tools/tools.json";
 
 export const metadata: Metadata = {
@@ -33,8 +32,8 @@ export default function AboutPage() {
       <section className="mt-12">
         <SectionTitle>Previously Built</SectionTitle>
         <p>
-          {projects.previous.map((project) => project.name).join(", ")}. More
-          on the <TextLink href="/projects">projects page</TextLink>.
+          APPSeCONNECT (an iPaaS platform), SBOeConnect, NAVeConnect, B2BMage
+          on Magento Commerce, and B2BWoo on WooCommerce.
         </p>
       </section>
 

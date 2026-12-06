@@ -81,7 +81,9 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 
   * Left: `Samarendra Ghosh` (bold). Do not use `samarendraghosh.com` as the navbar brand.
 
-  * Right: `Writing` · `Learn` · `Tools` · `Projects` · `About` · `[dark]` (or `[light]`).
+  * Right: `Writing` · `Learn` · `Tools` · `About` · `[dark]` (or `[light]`).
+
+  * Active section: the current section's link uses the primary text color; the rest stay muted. No underline or background.
 
 * **Browser `<title>` Pattern:**
 
@@ -114,9 +116,9 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 
 * **Footer:**
 
-  * Left: `© 2026 Samarendra Ghosh — Kolkata, India`
+  * Left: `© 2026 Samarendra Ghosh`
 
-  * Right: `GitHub · LinkedIn · RSS · hello@samarendraghosh.com`
+  * Right: `GitHub · LinkedIn · hello@samarendraghosh.com`
 
 ## 6. Page Blueprints
 
@@ -154,11 +156,7 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 
    * Minimal monospace table (`Tool` | `Category` | `My Take`) plus a `/uses` summary of personal stack.
 
-6. **Projects (`/projects`):**
-
-   * Clean list of current (`appse.ai`) and previous products (`APPSeCONNECT`, `SBOeConnect`, `NAVeConnect`, `B2BMage`, `B2BWoo`), plus open-source AI experiments.
-
-7. **About (`/about`):**
+6. **About (`/about`):**
 
    * Single-column personal essay: canonical intro (Kolkata, wife, daughter, travel with friends and family), `Currently Working On`, `Previously Built`, `Why I Write Here`, `Tools I Reach For`, and `Say Hello`.
 

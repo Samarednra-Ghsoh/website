@@ -26,7 +26,6 @@ npm run lint
 | Posts | `content/writing/*.md` (`title`, `date`, `description`, `tags`) |
 | Learn modules | `content/learn/NN-name.md`, ordered by file name |
 | Tools table | `content/tools/tools.json` |
-| Projects | `content/projects/projects.json` |
 | Bio (home + about) | `src/lib/profile.tsx` |
 | Name, links, nav, tracks | `src/lib/site.ts` |
 | Color tokens | `src/app/globals.css` |

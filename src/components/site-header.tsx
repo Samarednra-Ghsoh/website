@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { nav, site } from "@/lib/site";
+import { site } from "@/lib/site";
+import { NavLinks } from "./nav-links";
 import { ThemeToggle } from "./theme";
 
 export function SiteHeader() {
@@ -13,15 +14,7 @@ export function SiteHeader() {
           aria-label="Main"
           className="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm"
         >
-          {nav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-muted hover:text-fg"
-            >
-              {item.label}
-            </Link>
-          ))}
+          <NavLinks />
           <ThemeToggle />
         </nav>
       </div>

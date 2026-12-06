@@ -3,7 +3,6 @@ export const site = {
   url: "https://samarendraghosh.com",
   description:
     "Notes on AI for daily productivity, AI in tech teams, and learning AI from the ground up.",
-  location: "Kolkata, India",
   email: "hello@samarendraghosh.com",
   // Leave a link empty to hide it in the footer.
   github: "",
@@ -14,7 +13,6 @@ export const nav = [
   { href: "/writing", label: "Writing" },
   { href: "/learn", label: "Learn" },
   { href: "/tools", label: "Tools" },
-  { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
 ] as const;
 
