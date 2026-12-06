@@ -1,0 +1,9 @@
+{
+  "title": "Learn",
+  "pages": [
+    "01-foundations",
+    "02-data-prep",
+    "03-fine-tuning",
+    "04-agent-harness"
+  ]
+}

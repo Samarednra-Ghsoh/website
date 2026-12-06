@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Cursor",
+    "category": "Editor",
+    "take": "Where I write code and review agent diffs. AGENTS.md lives here for a reason."
+  },
+  {
+    "name": "Obsidian",
+    "category": "Notes",
+    "take": "Daily notes and first drafts. Markdown files I still own."
+  },
+  {
+    "name": "Ollama",
+    "category": "Local models",
+    "take": "Local runs for evals and experiments when I do not want a round trip."
+  },
+  {
+    "name": "TypeScript",
+    "category": "Language",
+    "take": "Default for product work. Strict mode, no mystery any."
+  },
+  {
+    "name": "Next.js",
+    "category": "Web",
+    "take": "This site, and a lot of appse.ai UI, lives here."
+  },
+  {
+    "name": "Fastify",
+    "category": "API",
+    "take": "When I need an HTTP service that stays out of the way."
+  },
+  {
+    "name": "APPSeCONNECT",
+    "category": "iPaaS",
+    "take": "The integration platform I spent years building. Still the reference in my head for ERP sync."
+  }
+]
