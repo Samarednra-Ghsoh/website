@@ -12,6 +12,14 @@
 
 * **Honest Primitives:** Use plain typography, hairline borders, bracketed tags, and ASCII cues instead of heavy cards, shadows, or rounded pill badges.
 
+### Headless MDX Rendering
+
+MDX from `fumadocs-mdx` is rendered **only** through a custom MDX component map that matches this typed-font system (Geist Mono, hairlines, bracketed tags, ASCII cues).
+
+* Do **not** install or use `fumadocs-ui`. Do **not** use default Fumadocs UI cards, docs sidebars, or callout themes.
+
+* Headings, paragraphs, lists, links, `---` dividers, and code blocks must look like the rest of the site, not a Fumadocs docs template.
+
 ## 2. Layout & Spacing
 
 * **Max Content Width:** `700px` (`max-w-[700px] mx-auto px-6`).
@@ -71,7 +79,7 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 
 * **Navigation Bar:**
 
-  * Left: `Samarendra Ghosh` (bold).
+  * Left: `Samarendra Ghosh` (bold). Do not use `samarendraghosh.com` as the navbar brand.
 
   * Right: `Writing` · `Learn` · `Tools` · `Projects` · `About` · `[dark]` (or `[light]`).
 
@@ -89,6 +97,8 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 
   * Back navigation: `<- Back to writing` (muted text, hover darkens/brightens).
 
+  * Learn module pagination: `<- Previous` / `Next ->`.
+
 * **Inline Links:** Subtle `1px` underline with `underline-offset-4`.
 
 * **Writing Index List:** Borderless rows aligned cleanly:
@@ -98,7 +108,9 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
   2026-11-05   How I Use AI for Daily Technical Writing     [productivity]
   ```
 
-* **Code Blocks:** Rounded `6px` (`rounded-md`), dark `#161616` surface in both themes, subtle top-right language label (e.g., `typescript`) in muted text, and horizontal scroll on overflow.
+* **Code Blocks:** Shiki (via `fumadocs-mdx`) inside our dark terminal container: background `#161616`, `1px` subtle border (`--border-hairline` / `#262626` in dark), `rounded-md` (`6px`), `13.5px–14px` Geist Mono. Same terminal chrome in **Light and Dark**. Language label top-right in muted text. Horizontal scroll on overflow. No Fumadocs/Shiki default docs chrome.
+
+* **Learn TOC (desktop):** Sticky table of contents from `fumadocs-core`, styled as plain monospace (muted headings, hairline, no card/sidebar kit) beside the `680px–720px` (`max-w-[700px]`) reading column.
 
 * **Footer:**
 
@@ -126,7 +138,7 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 
    * Metadata row: `Published: Nov 20, 2026` (left) and `[learn]` (right).
 
-   * Bold H1 title, body paragraphs, numbered H2 headings, dark code blocks, and `---` before the footer.
+   * Bold H1 title, body paragraphs, numbered H2 headings, dark terminal code blocks, and `---` before the footer.
 
 3. **Writing Index (`/writing`):**
 
@@ -135,6 +147,8 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 4. **Learn Hub (`/learn`):**
 
    * Four numbered modules (`01 Foundations`, `02 Data Prep`, `03 Fine-Tuning`, `04 Agent Harness`) with clear progression.
+
+   * **Module pages (`/learn/[slug]`):** Desktop sticky Table of Contents from `fumadocs-core`, styled as plain monospace matching the `680px–720px` single-column aesthetic. Footer of the article: `<- Previous` / `Next ->`.
 
 5. **Tools & Stack (`/tools`):**
 
@@ -157,3 +171,5 @@ The site respects `prefers-color-scheme` automatically, defaults to **Light Mode
 * **No** colored pill badges or icon-heavy cards.
 
 * **No** pop-up newsletter modals or intrusive banners.
+
+* **No** `fumadocs-ui` (or any third-party docs chrome) site-wide.
