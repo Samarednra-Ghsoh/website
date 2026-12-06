@@ -12,8 +12,8 @@
     },
     { "name": "SBOeConnect", "description": "" },
     { "name": "NAVeConnect", "description": "" },
-    { "name": "B2BMage", "description": "" },
-    { "name": "B2BWoo", "description": "" }
+    { "name": "B2BMage", "description": "Built on Magento Commerce." },
+    { "name": "B2BWoo", "description": "Built on WooCommerce." }
   ],
   "experiments": []
 }

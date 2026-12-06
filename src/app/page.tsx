@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Divider, PostList, SectionTitle } from "@/components/primitives";
-import { Bio } from "@/lib/profile";
+import { Bio, greeting } from "@/lib/profile";
 import { tracks } from "@/lib/site";
 import { posts } from "@/lib/source";
 
@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <section className="space-y-5">
         <h1 className="text-[28px] font-bold leading-tight tracking-[-0.02em]">
-          Hi, I’m Samarendra.
+          {greeting}
         </h1>
         <Bio />
       </section>

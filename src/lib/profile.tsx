@@ -1,19 +1,21 @@
-/**
- * Canonical intro, shared by the homepage and /about.
- * DRAFT: written from the facts in DESIGN.md §6. Replace with your own words.
- */
+/** Canonical intro, shared by the homepage and /about. */
+export const greeting = "Hi, I’m Samarendra Ghosh.";
+
 export function Bio() {
   return (
     <>
       <p>
-        I build integration and AI automation products at APPSeCONNECT Corp.
-        Today that is appse ai. Before it came APPSeCONNECT, SBOeConnect,
-        B2BMage and B2BWoo. I have been writing code for 20 years and teaching
-        AI for the last 5.
+        I’m an engineer and writer. I work on Product at APPSeCONNECT Corp,
+        where I help build appse ai. Previously, I built APPSeCONNECT (an iPaaS
+        platform), SBOeConnect, B2BMage on Magento Commerce, and B2BWoo on
+        WooCommerce. I’ve been coding for 20 years, and for the last 5, I’ve
+        focused on teaching and helping people understand and adopt AI tools.
       </p>
       <p>
-        I live in Kolkata with my wife and daughter. When I am not at a
-        keyboard, I am usually travelling with friends and family.
+        I love breaking down complex tech so it’s actually easy and enjoyable
+        to learn. Away from the keyboard, I’m married to someone much cooler
+        than me, dad to one daughter, and always up for travel with friends and
+        family.
       </p>
     </>
   );

@@ -23,13 +23,15 @@ npm run lint
 
 | What | Where |
 | --- | --- |
-| Posts | `content/writing/*.mdx` (`title`, `date`, `description`, `tags`) |
-| Learn modules | `content/learn/NN-name.mdx`, ordered by file name |
+| Posts | `content/writing/*.md` (`title`, `date`, `description`, `tags`) |
+| Learn modules | `content/learn/NN-name.md`, ordered by file name |
 | Tools table | `content/tools/tools.json` |
 | Projects | `content/projects/projects.json` |
 | Bio (home + about) | `src/lib/profile.tsx` |
 | Name, links, nav, tracks | `src/lib/site.ts` |
 | Color tokens | `src/app/globals.css` |
 | MDX component map | `src/components/mdx.tsx` |
+
+Write content as `.md`. Use `.mdx` only when a page needs JSX or components.
 
 Footer links for GitHub and LinkedIn appear once their URLs are set in `src/lib/site.ts`.

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageTitle, SectionTitle, TextLink } from "@/components/primitives";
-import { Bio } from "@/lib/profile";
+import { Bio, greeting } from "@/lib/profile";
 import { site } from "@/lib/site";
 import projects from "../../../content/projects/projects.json";
 import tools from "../../../content/tools/tools.json";
@@ -10,14 +10,14 @@ export const metadata: Metadata = {
   description: "Who I am, what I work on, and why I write here.",
 };
 
-/* DRAFT copy: written from the facts in DESIGN.md §6. Replace with your own words. */
+/* The sections below the bio are DRAFT copy. Replace with your own words. */
 export default function AboutPage() {
   return (
     <>
       <PageTitle>About</PageTitle>
 
       <section className="mt-8 space-y-5">
-        <p>Hi, I’m Samarendra.</p>
+        <p>{greeting}</p>
         <Bio />
       </section>
 
